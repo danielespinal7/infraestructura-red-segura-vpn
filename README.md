@@ -1,6 +1,6 @@
 # infraestructura-red-segura-vpn
 
-Proyecto de ASIR – Curso 2026/202
+Proyecto de ASIR – Curso 2026
 Daniel Espinal Parajón
 
 1. Descripción del proyecto
