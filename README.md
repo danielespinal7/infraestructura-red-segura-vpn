@@ -81,7 +81,11 @@ El proyecto estará compuesto por cuatro máquinas virtuales:
 La fase actual del proyecto es la de planificación y diseño.
 Porque ha definido la propuesta, sus objetivos, las tecnologías y la arquitectura inicial.
 
-9. Enlaces del proyecto
+9. Diseño técnico
+
+<img width="655" height="569" alt="image" src="https://github.com/user-attachments/assets/18b33549-a896-4c3a-9d77-dfd31478f054" />
+
+10. Enlaces del proyecto
 
 Tablero Jira: 
 
