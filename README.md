@@ -7,7 +7,12 @@ Daniel Espinal Parajón
 
 Este proyecto consiste en diseñar e implementar una infraestructura de red segura para una pequeña empresa, utilizando máquinas virtuales y herramientas de administración de sistemas. La infraestructura permitirá establecer conexiones remotas seguras mediante una VPN, proteger los servicios internos mediante un cortafuegos y controlar el estado de los servidores mediante un sistema centralizado de monitorización.
 
-2. Objetivos
+2. Justificación
+
+Las empresas necesitan proteger sus redes y permitir que sus trabajadores accedan a los recursos internos de forma segura desde ubicaciones externas.
+Este proyecto pretende dar respuesta a esa necesidad mediante tecnologías de código abierto que permitan mejorar la seguridad, controlar los accesos y detectar posibles incidencias.
+
+3. Objetivos
 
 - Diseñar una infraestructura de red virtualizada.
 - Configurar una VPN mediante OpenVPN y certificados digitales.
@@ -18,7 +23,7 @@ Este proyecto consiste en diseñar e implementar una infraestructura de red segu
 - Instalar y configurar Zabbix para monitorizar los servidores.
 - Realizar pruebas de conectividad, seguridad y monitorización.
 
-3. Tecnologías utilizadas
+4. Tecnologías utilizadas
 
 VirtualBox --> Virtualización de los equipos
 
@@ -44,7 +49,7 @@ MariaDB --> Base de datos de Zabbix
 
 GitHub --> Control y almacenamiento de documentación
 
-4. Funcionalidades principales
+5. Funcionalidades principales
 
 - Acceso remoto seguro mediante VPN.
 - Autenticación de clientes mediante certificados individuales.
@@ -53,7 +58,7 @@ GitHub --> Control y almacenamiento de documentación
 - Acceso controlado a los recursos de la red interna.
 - Monitorización del estado de los servidores y servicios.
 
-5. Arquitectura prevista
+6. Arquitectura prevista
 
 El proyecto estará compuesto por cuatro máquinas virtuales:
 - Servidor VPN y seguridad: Ubuntu Server, OpenVPN, UFW, Fail2ban y SSH.
@@ -61,7 +66,23 @@ El proyecto estará compuesto por cuatro máquinas virtuales:
 - Servidor de monitorización: Ubuntu Server, Zabbix y MariaDB.
 - Cliente remoto: Ubuntu Desktop con cliente OpenVPN.
 
-6. Estado actual del proyecto
+7. Planificación
+
+- Análisis y planificación.
+- Diseño de la arquitectura de red.
+- Preparación de las máquinas virtuales.
+- Instalación y configuración de VPN y seguridad.
+- Despliegue de servicios internos y monitorización.
+- Pruebas y validación.
+- Documentación y presentación final.
+
+8. Estado actual del proyecto
 
 La fase actual del proyecto es la de planificación y diseño.
 Porque ha definido la propuesta, sus objetivos, las tecnologías y la arquitectura inicial.
+
+9. Enlaces del proyecto
+
+Tablero Jira: 
+
+Página web GitHub Pages: 
