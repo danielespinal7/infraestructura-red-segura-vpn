@@ -85,6 +85,19 @@ Porque ha definido la propuesta, sus objetivos, las tecnologías y la arquitectu
 
 <img width="655" height="569" alt="image" src="https://github.com/user-attachments/assets/18b33549-a896-4c3a-9d77-dfd31478f054" />
 
+VM1 - Gateway VPN | Ubuntu Server 24.04 | 2 GB | DHCP / Red Interna: 10.10.10.1 | OpenVPN, UFW, Fail2ban y SSH
+VM2 - Servidor web | Ubuntu Server 24.04  |2 GB | IP 10.10.10.10 | Apache
+VM3 - Monitorización | Ubuntu Server 24.04 | 3 GB | IP 10.10.10.20 | Zabbix, MariaDB y agente Zabbix
+VM4 - Cliente remoto | Ubuntu Desktop 24.04 | 2 GB | DHCP / VPN: 10.8.0.2 | Cliente OpenVPN
+
+Redes virtuales:
+Red externa: NAT Network de VirtualBox, con asignación de direcciones mediante DHCP.
+Red interna: Internal Network de VirtualBox, con direccionamiento 10.10.10.0/24.
+Red VPN: 10.8.0.0/24, utilizada para las conexiones remotas mediante OpenVPN.
+
+La máquina VM1 tendrá dos interfaces de red y actuará como puerta de enlace entre la red externa y la red interna. El cliente remoto VM4 se conectará mediante un túnel VPN para acceder de forma segura a los recursos internos.
+(las ips son orientativas y la ram de las maquinas tambien)
+
 10. Enlaces del proyecto
 
 Tablero Jira: 
