@@ -103,3 +103,5 @@ La máquina VM1 tendrá dos interfaces de red y actuará como puerta de enlace e
 Tablero Jira: https://danielespinalparajon.atlassian.net/jira/software/projects/KAN/boards/1?filter=&groupBy=none&atlOrigin=eyJpIjoiOTEzZDdjNGFhNjg5NDRiYWFmZmFlZmVlNjEzMDg0MzMiLCJwIjoiaiJ9
 
 Página web GitHub Pages: https://danielespinal7.github.io/infraestructura-red-segura-vpn/
+
+Coste presupuestos del proyecto: https://docs.google.com/spreadsheets/d/1ZnAewcCPUSbLg4D5FMgnlEukjYsdJKQrZ6FjN0mI_Wc/edit?usp=sharing
