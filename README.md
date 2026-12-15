@@ -100,6 +100,6 @@ La máquina VM1 tendrá dos interfaces de red y actuará como puerta de enlace e
 
 10. Enlaces del proyecto
 
-Tablero Jira: 
+Tablero Jira: https://danielespinalparajon.atlassian.net/jira/software/projects/KAN/boards/1?filter=&groupBy=none&atlOrigin=eyJpIjoiOTEzZDdjNGFhNjg5NDRiYWFmZmFlZmVlNjEzMDg0MzMiLCJwIjoiaiJ9
 
 Página web GitHub Pages: 
